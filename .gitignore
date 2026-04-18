@@ -1,0 +1,16 @@
+# IDE
+.vscode/
+.idea/
+
+# Compiled files
+*.exe
+*.out
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# OS junk
+.DS_Store
+Thumbs.db
